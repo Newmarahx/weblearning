@@ -1,0 +1,33 @@
+#background {
+    background-color: grey;
+    width: 500px;
+    height: 500px;
+    margin: 55px;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border: 3px dotted rgb(50, 230, 27);
+}
+
+#main-card {
+    background-color: white;
+    width: 300px;
+    height: 300px;
+    margin: 100px;
+    padding: 30px;
+    border: 3px dashed rgb(17, 17, 77);
+}
+
+.card-one,
+.card-two,
+.card-three {
+    background-color: blue;
+}
+
+#para3{
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+}
