@@ -1,0 +1,78 @@
+body
+{
+    background: gainsboro;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+#header-div
+{
+    background: #ffffff;
+    height: 60px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+#links-container 
+{
+    list-style: none;
+    width: 200px;
+    background: transparent;
+    margin-bottom: 10px;
+    padding: 5px 20px;
+    flex: 2 1 auto;
+}
+
+.logo
+{
+    color: purple;
+    font-size: 30px;
+    margin-right: 20px;
+    font-weight: 900;
+}
+
+.link-item,
+#notification-tab
+{
+    color: purple;
+    display: inline;
+}
+
+.link-item
+{
+    /* margin-top: 40px; */
+    text-align: center;
+    align-content: center;
+    flex-wrap: wrap;
+}
+
+#user-icon
+{
+    background: purple;
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+    border-radius: 50%;
+    flex: 0 1 auto;
+}
+
+#notification-tab
+{
+    width: 10px;
+    height: 30px;
+    padding: 5px;
+    background: purple;
+    color: white;
+    flex: auto;
+    border-radius: 7px;
+    text-align: center;
+}
+
+*
+{
+    box-sizing: border-box;
+}
+
