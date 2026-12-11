@@ -13,15 +13,16 @@ body
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 10px;
 }
+
 
 #links-container 
 {
-    width: 70px;
-    background: transparent;
-    flex: 1 1 auto;
-    margin-right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1 0 70px;
+    border: 2px solid blue;
 }
 
 ul
@@ -36,37 +37,46 @@ ul
 {
     color: purple;
     font-size: 30px;
-    margin-left: 20px;
+    margin-left: 8px;
     font-weight: 900;
+    flex: 0 1 auto;
 }
 
 .link-item,
 #notification-tab
 {
     list-style: none;
+    font-size: 16px;
     color: purple;
 }
 
 #user-icon
 {
     background: purple;
-    width: 40px;
     height: 40px;
-    margin-right: 10px;
+    margin-right: 8px;
     border-radius: 50%;
-    flex: 0 1 auto;
+    flex: 0 0 40px;
 }
 
 #notification-tab
 {
+    width: 150px;
     height: 25px;
     padding: 5px;
     background: purple;
     color: white;
-    flex: auto;
+    flex: 1 0 auto;
     border-radius: 7px;
     text-align: center;
+    align-self: center;
 }
 
-
+#left,
+#right
+{
+    display: flex;
+    gap: 16px;
+    border: 2px solid green;
+}
 
