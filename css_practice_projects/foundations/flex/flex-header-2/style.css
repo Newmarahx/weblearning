@@ -22,7 +22,6 @@ body
     align-items: center;
     gap: 16px;
     flex: 1 0 70px;
-    border: 2px solid blue;
 }
 
 ul
@@ -77,6 +76,5 @@ ul
 {
     display: flex;
     gap: 16px;
-    border: 2px solid green;
 }
 

@@ -1,0 +1,49 @@
+* 
+{
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#flex-container 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+#title
+{
+    text-align: center;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+#items-container
+{
+    display: flex;
+    justify-content: center;
+    gap: 52px;
+}
+
+.one,
+.two,
+.three,
+.four
+{
+    text-align: center;
+    flex: 1 1 auto;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 12px;
+    width: 200px;
+}
+
+img
+{
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+}
+
