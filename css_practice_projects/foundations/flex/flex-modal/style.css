@@ -36,8 +36,7 @@ body
     height: 75px;
 }
 
-p,
-#warning-icon img
+p
 {
     margin-top: 0;
 }
@@ -97,5 +96,4 @@ p,
 {
     display: flex;
     gap: 5px;
-    /* border: 2px solid red; */
 }
